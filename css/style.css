@@ -1,0 +1,381 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #E5E7E2;
+}
+
+/* Шрифты */
+
+@font-face {
+    font-family: 'InterBlack';
+    src: url('../fonts/Inter-Black.woff2');
+}
+
+@font-face {
+    font-family: 'InterBold';
+    src: url('../fonts/Inter-Bold.woff2');
+}
+
+@font-face {
+    font-family: 'InterMedium';
+    src: url('../fonts/Inter-Medium.woff2');
+}
+
+@font-face {
+    font-family: 'InterRegular';
+    src: url('../fonts/Inter-Regular.woff2');
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../fonts/Manrope-Regular.woff2');
+}
+
+/* назначение шрифтов */
+.header-nav a, .footer nav, .footer-copyright {font-family: 'InterRegular', Arial, sans-serif;}
+
+.btn, h3, h4 {font-family: 'InterBold', Arial, sans-serif;}
+
+h1, .footer-contact span, h2 {font-family: 'InterBlack', Arial, sans-serif;}
+
+.hero-subtitle, .footer-contact, p, .card-services a {font-family: 'Manrope', Arial, sans-serif;}
+
+.card, label {font-family: 'InterMedium', Arial, sans-serif;}
+
+/* Заголовки */
+
+h1 {text-align: center;}
+
+h2 {
+    color: #01030A;
+    margin: 40px;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* секции */
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* кнопки */
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #6A9118;
+    color: #00040A;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn:hover {background-color: #87B41E;}
+
+.btn:active {
+    background-color: #567410;
+    transform: translateY(1px);
+}
+
+/* Шапка */
+
+.header {
+    background-color: #01030A;
+    padding: 6px 20px;
+    position: sticky;
+    top: 0;
+}
+
+.header-pos {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    display: flex;
+    height: 60px;
+}
+
+.header-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 27px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#active {color: #6A9118;}
+
+/* HERO */
+/* секция */
+.hero-section {
+    background: linear-gradient(90deg, #00060F 0%, #00060F 38%, #01030A 100%);
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 500px;
+    text-align: center;
+}
+
+/* заголовок */
+.hero-title {font-size: 40px;}
+
+.text-white {color: #fff;}
+
+.text-green {color: #6A9118;}
+
+.hero-subtitle {
+    color: #D9D6D4;
+    margin: 0 0 30px 0;
+}
+
+/* преимущества */
+
+.top, .bottom {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.card-advantages {
+    display: flex;
+    padding: 5px 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+    gap: 5px;
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.314);
+}
+
+.card-advantages img {
+    width: 60px;
+    height: 60px;
+}
+
+/* услуги + товары */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 37px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #F0EEED;
+    border-radius: 8px;
+    width: 280px;
+    padding: 10px;
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.314);
+}
+
+.card img {
+    margin: 28px;
+    width: 70px;
+}
+
+.card h3 {font-size: 18px;}
+
+.card p {font-size: 14px;}
+
+.card h4 {
+    font-size: 20px;
+    display: flex;
+}
+
+.card a {
+    color: #6A9118;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.price {
+    display: flex;
+    margin-bottom: -20px;
+}
+
+.discount {
+    color: #b4b4b4;
+    text-decoration: line-through;
+    display: flex;
+}
+
+.red {
+    font-size: 10px;
+    background-color: red;
+    color: white;
+    border-radius: 3px;
+    padding: 3px;
+}
+
+/* подвал */
+
+.footer {
+    background: #01030A;
+    color: #fff;
+    font-size: 15px;
+    padding: 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Ссылки */
+.footer a {
+    color: #fff;
+    text-decoration: none;
+    margin: 10px;
+    transition: color 0.3s;
+}
+
+.footer a:hover {color: #6A9118;}
+
+/* Соцсети */
+.soc {margin-bottom: 20px;}
+
+.soc img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+}
+
+/* Копирайт */
+.copy {
+    padding-top: 15px;
+    border-top: 1px solid #222;
+    color: #888;
+    font-size: 10px;
+}
+
+.copy p {margin: 0 0 5px;}
+
+.copy a {
+    color: #888;
+    text-decoration: underline;
+}
+
+/* таблицы */
+
+.table {justify-items: center;}
+
+.table .price {
+    width: 450px;
+    margin: 20px 0;
+    background: #fff;
+    font-size: 20px;
+    text-align: left;
+}
+
+.price th, .price td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #E5E7E2;
+    text-align: left;
+}
+
+.price th {
+    color: #00040a;
+    background: #f5f9ec;
+    border-bottom: 2px solid #87B41E;
+}
+
+/* стоимость справа */
+.price th:last-child, .price td:last-child {text-align: right;}
+
+/* фото товаров */
+.img-products {
+    width: 350px;
+    height: 350px;
+}
+
+/* контакты */
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.314);
+    border-radius: 8px;
+    padding: 20px;
+    align-items: center;
+    background-color: #fff;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #00040A;
+    transition: color 0.3s;
+}
+
+.contact a:hover {color: #6A9118;}
+
+/* форма */
+
+.form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.314);
+    border-radius: 8px;
+    background-color: white;
+}
+
+.form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    color: #00040a;
+}
+
+.form input, .form textarea, .form select {
+    padding: 12px 14px;
+    color: #222;
+    background: #fff;
+    border: 1px solid #E5E7E2;
+    border-radius: 8px;
+    outline: none;
+    width: auto;
+}
+/* растягивание поля вопроса */
+.form textarea{
+    resize: vertical;
+    min-height: 50px;
+    max-height: 250px;
+}
+
+.form input:focus, .form textarea:focus {
+    border-color: #6A9118;
+    box-shadow: 0 0 0 3px rgba(106, 145, 24, .15);
+}
+
+/* Чекбокс */
+.check {
+    display: flex;
+    align-items: flex-start;
+    font-size: 13px;
+    color: #555;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.check input {
+    margin-top: 2px;
+    accent-color: #6A9118;
+}
+
